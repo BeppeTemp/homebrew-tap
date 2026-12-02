@@ -6,28 +6,28 @@ cask "cartographer" do
     end
   end
 
-  version "0.30.0"
+  version "0.30.1"
 
   on_macos do
     on_arm do
-      sha256 "968ab02b72d8002a8d7c1b4d45b3150125d8f07ab876c5aa91a0dd989c0f16b8"
+      sha256 "0ab890038c9200c3b83da06818ecb69adcd05f2a04f2071d3f0856fc04f711bf"
       url "https://github.com/BeppeTemp/cartographer/releases/download/v#{version}/cartographer-darwin-arm64"
       binary "cartographer-darwin-arm64", target: "cartographer"
     end
     on_intel do
-      sha256 "e9b99473495cfebab5611255f0154789095e26deb5bbe07d6443549628cd6910"
+      sha256 "c87024ed73257e02fd144341f1f5f436d84ba8024b7b4d0ae264c63741e9dbf0"
       url "https://github.com/BeppeTemp/cartographer/releases/download/v#{version}/cartographer-darwin-amd64"
       binary "cartographer-darwin-amd64", target: "cartographer"
     end
   end
   on_linux do
     on_arm do
-      sha256 "1e4d1d3c60df38b8bf507c0e871d0a475987c81f693c23726701ee33cbf48f39"
+      sha256 "a3ae86e3cce504ab45c70b24b8214918a99e2864651d71519a38fd445bf59934"
       url "https://github.com/BeppeTemp/cartographer/releases/download/v#{version}/cartographer-linux-arm64"
       binary "cartographer-linux-arm64", target: "cartographer"
     end
     on_intel do
-      sha256 "da067cba90e63731ada4eb2a3c4172a1b861b0c736248c47f59d4ef37819c03a"
+      sha256 "261f12530789ce36641b57d895adc06c13c87869c25ac67a77e4f48d62f0c378"
       url "https://github.com/BeppeTemp/cartographer/releases/download/v#{version}/cartographer-linux-amd64"
       binary "cartographer-linux-amd64", target: "cartographer"
     end
