@@ -6,28 +6,28 @@ cask "cartographer" do
     end
   end
 
-  version "0.32.0"
+  version "0.33.0"
 
   on_macos do
     on_arm do
-      sha256 "98ffe9ca98b28c868b81b4ec6055194a4dfd2ac851740fd8f6317782cfd528ff"
+      sha256 "38390889a0a9d52a4d3cf565ffcf266f3b6c3d2d390a31edba29979aeda9032d"
       url "https://github.com/BeppeTemp/cartographer/releases/download/v#{version}/cartographer-darwin-arm64"
       binary "cartographer-darwin-arm64", target: "cartographer"
     end
     on_intel do
-      sha256 "c10f9d3d88891691564226b0ecffc5a12bc1bae17173fb0b3cfedd1999809e99"
+      sha256 "0da3052a0c41f20af723f704491a07720a93bb0b98505c82c779f371e8fb5f71"
       url "https://github.com/BeppeTemp/cartographer/releases/download/v#{version}/cartographer-darwin-amd64"
       binary "cartographer-darwin-amd64", target: "cartographer"
     end
   end
   on_linux do
     on_arm do
-      sha256 "37b69aaebd22082144a78876e8f042988099238372d1f9e6f35159f6f3cb7116"
+      sha256 "0ad9ca5c194acddac71baf7c81a71fa96b2af04b4f57ece91e5df4709adb5d05"
       url "https://github.com/BeppeTemp/cartographer/releases/download/v#{version}/cartographer-linux-arm64"
       binary "cartographer-linux-arm64", target: "cartographer"
     end
     on_intel do
-      sha256 "20d135c40f51e8c843748a5a0d5c66d1a765878167a5140634bfd428bc45d99d"
+      sha256 "3bfb7f62e68ed691356ce747ae03eada6a55e7fb36a4bc75a3acbc4b482c2ff7"
       url "https://github.com/BeppeTemp/cartographer/releases/download/v#{version}/cartographer-linux-amd64"
       binary "cartographer-linux-amd64", target: "cartographer"
     end
@@ -45,6 +45,6 @@ cask "cartographer" do
 
   caveats <<~EOS
     First install: cartographer setup   (server, first knowledge base and agents, in one guided step)
-    Upgrade:       nothing to do — the next cartographer sync switches the service to the new binary; cartographer upgrade-repair does it now
+    Upgrade:       nothing to do — the next cartographer sync restarts the service on the new version; if it runs another install's binary, run cartographer upgrade-repair
   EOS
 end
